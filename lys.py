@@ -12,7 +12,7 @@ forlygte.off()
 baglygte.off()
 
 
-threshold = 800
+threshold = 2300
 
 
 def update():
