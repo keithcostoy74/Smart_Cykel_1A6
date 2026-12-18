@@ -48,7 +48,7 @@ bremselys.startup()
 
 
 last_gps_sent = None
-gps_interval = 180000
+gps_interval = 10000
 
 
 telemetry = {"theft_detected": False, "alarm_status": krav9.get_status()}
